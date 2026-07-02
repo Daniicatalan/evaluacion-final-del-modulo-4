@@ -1,0 +1,231 @@
+/* ===========================================
+   RESET GENERAL
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================================
+   BODY
+=========================================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+    color:white;
+
+    padding:30px;
+
+}
+
+/* ===========================================
+   CONTENEDOR
+=========================================== */
+
+.contenedor{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+/* ===========================================
+   TITULOS
+=========================================== */
+
+h1{
+
+    text-align:center;
+
+    color:#7CFC00;
+
+    margin-bottom:15px;
+
+    font-size:38px;
+
+}
+
+.descripcion{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    color:#dcdcdc;
+
+    font-size:18px;
+
+}
+
+h2{
+
+    color:#2c3e50;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================================
+   BOTONES
+=========================================== */
+
+.botones{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    margin-bottom:40px;
+
+}
+
+button{
+
+    background:#00b894;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#00e676;
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================================
+   SECCION RESULTADO
+=========================================== */
+
+section{
+
+    background:white;
+
+    color:#333;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.4);
+
+}
+
+/* ===========================================
+   RESULTADO
+=========================================== */
+
+#resultado{
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+#resultado p{
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================================
+   LISTAS
+=========================================== */
+
+ul{
+
+    margin-left:25px;
+
+    margin-top:10px;
+
+}
+
+li{
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================================
+   TARJETAS DE INFORMACION
+=========================================== */
+
+.tarjeta{
+
+    border:2px solid #00b894;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    background:#f8f8f8;
+
+}
+
+.tarjeta h3{
+
+    color:#00b894;
+
+    margin-bottom:15px;
+
+}
+
+.tarjeta p{
+
+    margin:8px 0;
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:700px){
+
+    .botones{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    button{
+
+        width:250px;
+
+    }
+
+}
